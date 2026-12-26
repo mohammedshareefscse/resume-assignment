@@ -82,3 +82,10 @@ th[colspan] {
 .resume .paper ul {
   margin: 2pt 0;
 }
+.biodata .paper {
+  font-size: 10pt !important;
+  line-height: 1.24 !important;
+}
+.biodata th, .biodata td {
+  padding: 2pt 4pt;
+}

@@ -44,7 +44,7 @@ if (location.hash === "#pdf")
 $("#copy").on("click", async () => {
   const email = document.querySelector('main a[href^="mailto"]');
   try {
-    await navigator.clipboard.writeText(email.textContent);
+    await navigator.clipboard.writeText(email.textContent.trim());
     $("[role=status]").text("Email copied.");
   } catch {
     window.getSelection().selectAllChildren(email);
