@@ -1,0 +1,84 @@
+@page {
+  size: A4;
+  margin: 15mm;
+}
+* {
+  animation: none !important;
+  transition: none !important;
+  box-shadow: none !important;
+  color: #111 !important;
+}
+.bar,
+footer,
+.toolbar,
+button {
+  display: none !important;
+}
+body,
+.paper {
+  background: white !important;
+  font:
+    10.5pt/1.36 Arial,
+    sans-serif !important;
+}
+.paper {
+  width: 100%;
+  margin: 0;
+  border: none;
+  padding: 0;
+}
+.paper h1 {
+  font-size: 20pt;
+  margin-bottom: 4pt;
+}
+.paper h2,
+th[colspan] {
+  font-size: 13pt;
+  margin: 11pt 0 4pt;
+}
+.paper h3 {
+  font-size: 11pt;
+  margin: 6pt 0 2pt;
+}
+h2,
+h3,
+tbody tr:first-child {
+  break-after: avoid;
+}
+article,
+tr,
+li,
+.biodata section {
+  break-inside: avoid;
+}
+.resume section:nth-of-type(5) {
+  break-before: page;
+}
+.paper a {
+  text-decoration: none;
+}
+.paper .portrait {
+  width: 22mm;
+  border: 1px solid #ccc;
+}
+table {
+  margin-top: 8pt;
+}
+th,
+td,
+th[colspan] {
+  padding: 3pt;
+}
+.resume .paper {
+  font-size: 10pt !important;
+  line-height: 1.23 !important;
+}
+.resume .paper h2 {
+  margin: 7pt 0 3pt;
+  padding-bottom: 2pt;
+  font-size: 12pt;
+}
+.resume .paper p,
+.resume .paper ul {
+  margin: 2pt 0;
+}

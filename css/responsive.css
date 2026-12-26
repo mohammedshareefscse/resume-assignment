@@ -1,0 +1,105 @@
+@media (max-width: 950px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .orbit i {
+    font-size: 18px;
+    padding: 12px;
+  }
+  .extras {
+    gap: 12px;
+  }
+  .hero {
+    grid-template-columns: 58% 42%;
+  }
+}
+@media (max-width: 760px) {
+  .bar .row {
+    height: 66px;
+  }
+  #menu {
+    display: block;
+    padding: 10px 14px;
+  }
+  #links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 12px 6%;
+    box-shadow: 0 12px 20px #1111;
+  }
+  #links a {
+    display: block;
+    padding: 12px;
+  }
+  .bar [aria-current]:after {
+    display: none;
+  }
+  .hero,
+  .about,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .hero,
+  .block,
+  .band {
+    padding: 42px 0;
+  }
+  .hero h1 {
+    font-size: clamp(43px, 13vw, 68px);
+  }
+  .orbit {
+    width: min(83%, 360px);
+    margin: 55px auto 16px;
+  }
+  .portrait {
+    font-size: 19vw;
+  }
+  .extras .social {
+    width: 100%;
+    border: 0;
+  }
+  .actions {
+    gap: 8px;
+  }
+  .actions a {
+    padding: 14px 10px;
+    font-size: 14px;
+  }
+  .paper {
+    padding: 16px;
+    font-size: 14px;
+  }
+  .paper h1 {
+    font-size: 25px;
+  }
+  .paper .portrait {
+    width: 74px;
+    font-size: 24px;
+  }
+  th,
+  td {
+    padding: 6px;
+  }
+  thead th:first-child {
+    width: 39%;
+  }
+  footer nav {
+    gap: 13px;
+    font-size: 14px;
+  }
+}
+@media (min-width: 761px) {
+  #links {
+    display: flex !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    transform: none !important;
+  }
+}
